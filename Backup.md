@@ -1,4 +1,4 @@
-Tested with Firefox OS 1.3 and 2.0
+Tested with Firefox OS 1.3 and 2.0.
 
  1. Backup your entire profile using [backup_restore_profile.sh][1]. The profile includes your WhatsApp messages.
 
