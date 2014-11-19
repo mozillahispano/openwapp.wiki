@@ -7,7 +7,7 @@ Steps have been tested by migrating data from a Geeksphone Keon (FFOS 1.3) to a 
  2. Using [`backup_restore_profile.sh`][1] back up user profiles from the Keon
     and the Flame into `keon-profile` and `flame-profile`.
 
- 3. To determine the location of the "OpenWapp" configuration, open
+ 3. To determine the location of the OpenWapp configuration, open
     `keon-profile/data-local/webapps/webapps.json`:
 
         "{ff7bf2bb-f923-4ca3-bc55-901b726e4d29}": {
