@@ -21,7 +21,7 @@ Steps have been tested by migrating data from a Geeksphone Keon (FFOS 1.3) to a 
         $ ID="1030+f+app+++{ff7bf2bb-f923-4ca3-bc55-901b726e4d29}"
         $ SRC="keon-profile/data-local/storage/persistent/$ID"
 
- 4. For the Flame, the same method as above gives the destination, located at a different path, e.g.:
+ 4. For the Flame, the same method as above gives the destination. Note that the base path is now relative to the device instead of the backup. Example:
 
         $ ID="1033+f+app+++{74c82744-1aa6-4061-a6ac-4e2544368ac8}"
         $ DEST="/data/local/storage/persistent/$ID"
