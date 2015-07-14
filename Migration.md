@@ -1,12 +1,12 @@
 Follow these steps at your own risk!
 
-Steps have been tested by migrating data from a Geeksphone Keon (FFOS 1.3) to a Flame (FFOS 2.0):
+## Migration from a Geeksphone Keon (FFOS 1.3) to a Flame (FFOS 2.0):
 
  1. Turn Internet access off on both devices, so that no new messages appear during the process.
 
  2. Install OpenWapp on the Flame. There's no need to set it up.
 
- 3. Using [`backup_restore_profile.sh`][1] back up user profiles from the Keon
+ 3. Using [`backup_restore_profile.py`][1] back up user profiles from the Keon
     and the Flame into `keon-profile` and `flame-profile`.
 
  4. To determine the location of the OpenWapp configuration, open
@@ -49,4 +49,4 @@ Steps have been tested by migrating data from a Geeksphone Keon (FFOS 1.3) to a 
 When opening OpenWapp on the Flame, and if it's not yet registered, briefly the
 messages may flash up, and then you will be asked to verify your number.
 
-[1]: https://github.com/Mozilla-TWQA/B2G-flash-tool/blob/master/backup_restore_profile.sh
+[1]: https://github.com/Mozilla-TWQA/B2G-flash-tool/blob/master/backup_restore_profile.py
